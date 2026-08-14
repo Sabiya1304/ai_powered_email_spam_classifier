@@ -1,0 +1,43 @@
+import sqlite3
+
+def init_db():
+    # Connect to SQLite database (it will create the file if it doesn't exist)
+    conn = sqlite3.connect('database.db')
+    c = conn.cursor()
+
+    # Create the 'users' table for storing user credentials (username, password)
+    c.execute('''
+        CREATE TABLE IF NOT EXISTS users (
+            id INTEGER PRIMARY KEY,
+            username TEXT,
+            password TEXT
+        )
+    ''')
+
+    # Create the 'searched_emails' table for storing searched emails
+    c.execute('''
+        CREATE TABLE IF NOT EXISTS searched_emails (
+            id INTEGER PRIMARY KEY,
+            username TEXT,
+            email TEXT,
+            message TEXT
+        )
+    ''')
+
+    # Create the 'classifications' table for storing email classification results
+    c.execute('''
+        CREATE TABLE IF NOT EXISTS classifications (
+            id INTEGER PRIMARY KEY,
+            username TEXT,
+            email TEXT,
+            message TEXT,
+            result TEXT
+        )
+    ''')
+
+    # Commit the changes and close the connection
+    conn.commit()
+    conn.close()
+
+# Initialize the database when the application starts
+init_db()

@@ -1,0 +1,7 @@
+Flask
+pickle-mixin
+numpy
+pandas
+matplotlib
+FPDF
+Flask-Mail

@@ -1,0 +1,256 @@
+[
+    {
+        "question": "What is spam in email terminology?",
+        "options": [
+            "A type of canned meat",
+            "Unwanted or junk email",
+            "A secure email encryption method",
+            "An email response system"
+        ],
+        "answer": "Unwanted or junk email"
+    },
+    {
+        "question": "Which of the following is a common sign of a phishing email?",
+        "options": [
+            "Personalized greeting",
+            "Urgent request for sensitive information",
+            "Email from a known contact",
+            "Proper grammar and spelling"
+        ],
+        "answer": "Urgent request for sensitive information"
+    },
+    {
+        "question": "What should you do if you receive a suspicious email?",
+        "options": [
+            "Click the links to check",
+            "Reply and ask for verification",
+            "Report it and do not interact",
+            "Forward it to everyone to warn them"
+        ],
+        "answer": "Report it and do not interact"
+    },
+    {
+        "question": "What does SPF stand for in email security?",
+        "options": [
+            "Spam Prevention Framework",
+            "Secure Phishing Filter",
+            "Sender Policy Framework",
+            "Safe Protocol Function"
+        ],
+        "answer": "Sender Policy Framework"
+    },
+    {
+        "question": "How can you tell if an email attachment is safe?",
+        "options": [
+            "If it comes from an unknown sender",
+            "By scanning it with an antivirus program",
+            "If it has a .exe extension",
+            "If the email says it's important"
+        ],
+        "answer": "By scanning it with an antivirus program"
+    },
+
+        {
+            "question": "What is the best way to create a strong password?",
+            "options": [
+                "Using your name and birth year",
+                "Using 'password123' because it's easy to remember",
+                "A mix of letters, numbers, and symbols",
+                "Using the same password for all accounts"
+            ],
+            "answer": "A mix of letters, numbers, and symbols"
+        },
+        {
+            "question": "You receive a message saying you won a lottery you never entered. What should you do?",
+            "options": [
+                "Click the link to claim your prize",
+                "Reply with your personal details",
+                "Ignore or report the message",
+                "Tell your friends to try their luck"
+            ],
+            "answer": "Ignore or report the message"
+        },
+        {
+            "question": "Your friend sends you a strange message with just a link. What should you do?",
+            "options": [
+                "Click the link quickly",
+                "Ask your friend if they really sent it",
+                "Share it with others",
+                "Enter your login details to check"
+            ],
+            "answer": "Ask your friend if they really sent it"
+        },
+        {
+            "question": "Which website address looks safe to click?",
+            "options": [
+                "www.bank-secure-login.com",
+                "www.bank.com",
+                "www.bank.verify-account.com",
+                "www.freebankprize.com"
+            ],
+            "answer": "www.bank.com"
+        },
+        {
+            "question": "How can you tell if a website is secure?",
+            "options": [
+                "It has 'https://' and a lock icon in the address bar",
+                "It has bright colors and flashing ads",
+                "It asks for your password in a pop-up",
+                "It promises free money or gifts"
+            ],
+            "answer": "It has 'https://' and a lock icon in the address bar"
+        },
+        {
+            "question": "Why should you avoid using public Wi-Fi for online banking?",
+            "options": [
+                "Because it’s slow",
+                "Hackers can steal your data",
+                "It costs money",
+                "It only works on mobile phones"
+            ],
+            "answer": "Hackers can steal your data"
+        },
+        {
+            "question": "You get a call from someone claiming to be your bank asking for your password. What should you do?",
+            "options": [
+                "Give them the password if they sound official",
+                "Hang up and call your bank directly",
+                "Tell them your security questions instead",
+                "Ask them to email you for confirmation"
+            ],
+            "answer": "Hang up and call your bank directly"
+        },
+        {
+            "question": "What is two-factor authentication (2FA)?",
+            "options": [
+                "Logging in with just a password",
+                "Using two different passwords for one account",
+                "A second security step, like a code sent to your phone",
+                "Having two devices for the same account"
+            ],
+            "answer": "A second security step, like a code sent to your phone"
+        },
+        {
+            "question": "What is a common trick scammers use in phishing emails?",
+            "options": [
+                "Telling you to relax and take your time",
+                "Saying your account will be locked if you don’t act fast",
+                "Using your correct account number in the email",
+                "Only sending emails to your official bank email"
+            ],
+            "answer": "Saying your account will be locked if you don’t act fast"
+        },
+        {
+            "question": "What is the safest way to download an app?",
+            "options": [
+                "From a random website offering free downloads",
+                "From the official app store (Google Play Store, Apple App Store)",
+                "From a link in a text message",
+                "By searching for 'free version' online"
+            ],
+            "answer": "From the official app store (Google Play Store, Apple App Store)"
+        },
+
+    {
+        "question": "What should you do if a website asks for your credit card details but looks suspicious?",
+        "options": [
+            "Enter your details quickly before the offer expires",
+            "Check if the website has 'https://' and a lock icon",
+            "Share your card details only through email",
+            "Ignore your doubts and continue"
+        ],
+        "answer": "Check if the website has 'https://' and a lock icon"
+    },
+    {
+        "question": "Why should you avoid clicking on pop-up ads that say 'You won a prize'?",
+        "options": [
+            "Because they can contain malware or scams",
+            "Because the prize is too big to be real",
+            "Because they slow down your internet",
+            "Because they only work on mobile phones"
+        ],
+        "answer": "Because they can contain malware or scams"
+    },
+    {
+        "question": "You get an email from Netflix saying your account is locked. What should you do?",
+        "options": [
+            "Click the link and enter your details",
+            "Ignore the email and log in directly from the official website",
+            "Forward the email to everyone you know",
+            "Reply with your username and password"
+        ],
+        "answer": "Ignore the email and log in directly from the official website"
+    },
+    {
+        "question": "What should you do before using a USB drive from someone else?",
+        "options": [
+            "Plug it in immediately to check its contents",
+            "Scan it with an antivirus program",
+            "Trust it if your friend says it's safe",
+            "Use it only on your personal laptop"
+        ],
+        "answer": "Scan it with an antivirus program"
+    },
+    {
+        "question": "What is the safest way to back up your important files?",
+        "options": [
+            "Save them only on your computer",
+            "Email them to yourself",
+            "Use an external hard drive or cloud storage",
+            "Print them out on paper"
+        ],
+        "answer": "Use an external hard drive or cloud storage"
+    },
+    {
+        "question": "How can you tell if an online shopping website is fake?",
+        "options": [
+            "It offers unbelievable discounts and no contact details",
+            "It has a modern design and colorful buttons",
+            "It asks you to create an account before shopping",
+            "It has customer reviews on every product"
+        ],
+        "answer": "It offers unbelievable discounts and no contact details"
+    },
+    {
+        "question": "What does a hacker need to access your bank account?",
+        "options": [
+            "Your full name and home address",
+            "Your password and OTP (One-Time Password)",
+            "The name of your bank",
+            "A photo of your debit card"
+        ],
+        "answer": "Your password and OTP (One-Time Password)"
+    },
+    {
+        "question": "Why is it risky to use the same password for all accounts?",
+        "options": [
+            "Because it’s hard to remember",
+            "Because if one account is hacked, all accounts are at risk",
+            "Because long passwords are unnecessary",
+            "Because websites don’t allow repeated passwords"
+        ],
+        "answer": "Because if one account is hacked, all accounts are at risk"
+    },
+    {
+        "question": "You receive a call from an unknown number asking for your bank details. What should you do?",
+        "options": [
+            "Give the details if they sound official",
+            "Hang up and call your bank directly to verify",
+            "Ask them to send you an email",
+            "Tell them a fake password to check if they’re real"
+        ],
+        "answer": "Hang up and call your bank directly to verify"
+    },
+    {
+        "question": "What is the safest way to log in to your accounts?",
+        "options": [
+            "Using 'remember me' on all devices",
+            "Logging in from public computers",
+            "Using a strong password and two-factor authentication (2FA)",
+            "Saving your passwords in a text file on your desktop"
+        ],
+        "answer": "Using a strong password and two-factor authentication (2FA)"
+    }
+
+]
+    

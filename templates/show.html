@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Email Spam Classifier</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  <style>
+    /* Ensure Full-Height Layout */
+  html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Ensures footer stays at bottom */
+  }
+
+  /* Main Content (Ensures footer stays at bottom) */
+  .main-content {
+    flex: 1; /* Pushes the footer down */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centers content */
+    align-items: center;
+    width: 100%; /* Ensures full width */
+  }
+/* Result Card - Increased Size */
+.result-card {
+  background-color: #1E1E1E;
+  color: #FFFFFF;
+  padding: 30px;  /* ⬆ Increased padding for more space */
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(255, 255, 255, 0.15); /* ⬆ Slightly stronger shadow */
+  text-align: center;
+  margin: auto;
+  width: 600px; /* ⬆ Increased width */
+  max-width: 90%; /* Ensures responsiveness */
+  min-height: 250px; /* ⬆ Increased height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+  h2 {
+    color: #FF3CAC; /* Neon pink heading */
+  }
+
+  /* ✅ Button Container Fix */
+.button-container {
+  display: flex;
+  justify-content: center; /* Centers buttons horizontally */
+  align-items: center; /* Aligns buttons in the middle */
+  flex-wrap: nowrap; /* Prevents wrapping to the next line */
+  gap: 15px; /* Space between buttons */
+  margin-top: 20px;
+}
+
+/* ✅ Fix Button Width */
+.btn {
+  background-color: #FF69B4;
+  border: none;
+  width: auto; /* Adjust width dynamically */
+  height: 50px;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px; /* Ensures proper spacing */
+  transition: background 0.3s ease, transform 0.2s;
+  text-decoration: none; /* Remove underlines if using <a> */
+  white-space: nowrap; /* Prevents text from breaking */
+}
+
+.btn{
+  color: black !important; /* Ensures visibility */
+}
+
+.btn:hover {
+  color: white !important; /* Changes color on hover */
+}
+
+/* ✅ Fix Button Hover */
+.btn:hover {
+  background-color: #9B51E0;
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(155, 81, 224, 0.5);
+}
+/* Footer (Always at Bottom) */
+.footer {
+  background: #F8F9FA;
+  text-align: center;
+  padding: 20px 0;
+  width: 100%;
+  margin-top: auto; /* Ensures it stays at the bottom */
+}
+
+      
+  </style>
+</head>
+
+<body>
+  {% include 'header.html' %}
+  <div class="main-content">  <!-- ✅ Add this -->
+    <div class="container mt-5">
+      <div class="result-card mx-auto" style="max-width: 500px;">
+        <h2 class="mb-3">📧 Email Classification Result</h2>
+        {% if prediction == 'Spam' %}
+        <p class="spam">🚨 This email is Spam!</p>
+        {% else %}
+        <p class="not-spam">✅ This email is Safe!</p>
+        {% endif %}
+    
+        <div class="d-flex justify-content-center gap-3 mt-3">
+          <a href="/" class="btn btn-primary btn-classify">🔄 Classify Another Email</a>
+          <a href="{{ url_for('download_report') }}" class="btn btn-success">📥 Download Report</a>
+        </div>
+
+        <!-- New row for the quiz button -->
+        <div class="d-flex justify-content-center mt-3">
+          <a href="{{ url_for('quiz') }}" class="btn btn-warning">🧠 Test Your Knowledge!</a>
+        </div>
+
+      </div>
+    </div>
+  </div>  
+<!-- ✅ Close main-content div here -->
+
+  {% include 'footer.html' %}
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="{{ url_for('static', filename='scripts.js') }}"></script>
+</body>
+
+
+</html>

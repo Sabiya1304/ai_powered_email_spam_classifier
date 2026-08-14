@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .leaderboard-container {
+            width: 70%;
+            margin: 50px auto;
+            padding: 20px;
+            background: linear-gradient(145deg, #6a0dad, #3b0b6f);
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        h1 {
+            font-size: 2em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            animation: glow 1.5s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 5px #ffdd57, 0 0 10px #ffdd57; }
+            to { text-shadow: 0 0 10px #ffdd57, 0 0 20px #ffdd57; }
+        }
+
+        .leaderboard-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            font-size: 1.2em;
+        }
+
+        .leaderboard-table th, .leaderboard-table td {
+            padding: 15px;
+            border: 1px solid white;
+        }
+
+        .leaderboard-table th {
+            background: #9b59b6;
+            color: white;
+        }
+
+        .medal {
+            width: 30px;
+            height: 30px;
+        }
+
+        .gold { content: url("https://cdn-icons-png.flaticon.com/512/2583/2583364.png"); }
+        .silver { content: url("https://cdn-icons-png.flaticon.com/512/2583/2583341.png"); }
+        .bronze { content: url("https://cdn-icons-png.flaticon.com/512/2583/2583369.png"); }
+
+        .back-button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: pink;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.2em;
+            cursor: pointer;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slideIn {
+            from { transform: translateX(-100%); }
+            to { transform: translateX(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="leaderboard-container">
+        <h1>🏆 Quiz Leaderboard</h1>
+        <table class="leaderboard-table">
+            <thead>
+                <tr>
+                    <th>Rank</th>
+                    <th>Username</th>
+                    <th>Score</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for entry in leaderboard %}
+                    <tr style="animation: slideIn 0.5s ease-in-out {{ loop.index0 * 0.1 }}s;">
+                        <td>
+                            {% if loop.index == 1 %}
+                                <img src="https://cdn-icons-png.flaticon.com/512/2583/2583364.png" class="medal gold">
+                            {% elif loop.index == 2 %}
+                                <img src="https://cdn-icons-png.flaticon.com/512/2583/2583341.png" class="medal silver">
+                            {% elif loop.index == 3 %}
+                                <img src="https://cdn-icons-png.flaticon.com/512/2583/2583369.png" class="medal bronze">
+                            {% else %}
+                                #{{ loop.index }}
+                            {% endif %}
+                        </td>
+                        <td>{{ entry.username }}</td>
+                        <td>{{ entry.score }}</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        <button class="back-button" onclick="window.location.href='/quiz'">Back to Quiz</button>
+    </div>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - AI Spam Classifier</title>
+    
+    <!-- Bootstrap & Google Fonts -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Link to Static CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <!-- Include your theme-switching JavaScript here -->
+  <script src="{{ url_for('static', filename='scripts.js') }}"></script>
+
+    <!-- Animate.css for Animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+    <head>
+        <style>
+            h2 {
+                background: linear-gradient(to right, #FF6EC4, #7873F5); /* Pink to Purple Gradient */
+                background-clip: text;
+                -webkit-text-fill-color: transparent;
+                font-weight: bold;
+            }
+        </style>
+</head>
+<body>
+
+    {% include 'header.html' %}
+
+    <!-- Hero Section -->
+    <div class="hero container text-center mt-5 animate__animated animate__fadeIn">
+        <h1 class="animate__animated animate__fadeInDown">Welcome to AI Spam Classifier</h1>
+        <p class="animate__animated animate__fadeInUp">Your AI-powered solution to filter out unwanted emails effectively.</p>
+        <a href="{{ url_for('home') }}" class="btn btn-cta animate__animated animate__pulse animate__infinite">Try It Now</a>
+    </div>
+<!-- Why We Built This -->
+<div class="container mt-5 text-center">
+    <div class="glowing-box">
+        <h2>Why We Built This</h2>
+    </div>
+    <p>
+        In today’s digital world, spam emails clutter inboxes, cause security risks, and waste time. 
+        We wanted to create an <strong>AI-driven</strong> solution that <strong>protects users</strong> from unwanted messages 
+        while ensuring <strong>high accuracy and privacy</strong>.
+    </p>
+</div>
+
+<!-- Our Efforts -->
+<div class="container mt-5 text-center">
+    <div class="glowing-box">
+        <h2>Our Efforts</h2>
+    </div>
+    <p>
+        Our team spent months researching <strong>machine learning techniques</strong>, fine-tuning spam detection 
+        algorithms, and ensuring <strong>user security</strong>. We <strong>trained our AI model</strong> using thousands of 
+        real-world spam emails, making it one of the most <strong>accurate</strong> spam classifiers available.
+    </p>
+</div>
+
+<!-- Features Section -->
+<div class="container mt-5 text-center">
+    <div class="glowing-box">
+        <h2>Key Features</h2>
+    </div>
+    <ul style="list-style: none; padding: 0;">
+        <li>🛡️ <strong>AI-powered real-time spam detection</strong></li>
+        <li>⚡ <strong>Fast and efficient email classification</strong></li>
+        <li>🎯 <strong>Over 98% accuracy in spam detection</strong></li>
+        <li>🔒 <strong>Safe and secure, no data stored</strong></li>
+        <li>📊 <strong>Continuous learning for better results</strong></li>
+    </ul>
+</div>
+
+<!-- Final CTA -->
+<div class="container text-center mt-5">
+    <h2>Join Us in Making Email Safer</h2>
+    <p>We believe in a <strong>spam-free</strong> digital world. Try our AI-powered spam classifier today 
+        and take control of your inbox!
+    </p>
+    <a href="{{ url_for('home') }}" class="btn btn-cta">Get Started</a>
+</div>
+
+
+
+    {% include 'footer.html' %}
+
+    <!-- Bootstrap & Animate.css JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

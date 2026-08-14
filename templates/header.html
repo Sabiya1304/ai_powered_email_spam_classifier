@@ -1,0 +1,54 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark w-100">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/">Email Spam Classifier</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a id="home-button" class="nav-link" href="{{ url_for('home') }}">Home</a>
+      </li>
+      
+        <!-- Login Button (Visible)
+        <li class="nav-item">
+          <a id="login-button" class="nav-link" href="/login">Login</a>
+        </li> -->
+        <!-- Dropdown Menu for Register & Logout -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="userDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Account
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userDropdown">
+            <li><a class="dropdown-item" id="login-button" href="/login">Login</a></li>
+            <li><a class="dropdown-item" id="register-button" href="/register">Register</a></li>
+            <li><a class="dropdown-item" href="/logout">Logout</a></li>
+
+          </ul>
+        </li>
+
+        <!-- About & Contact Links -->
+        <li class="nav-item">
+          <a class="nav-link" href="/about">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/contact">Contact</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/quiz">Quiz</a>
+        </li>
+
+        <!-- Theme Toggle Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="themeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Theme
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="themeDropdown">
+            <li><button class="dropdown-item" id="light-theme">Light Theme</button></li>
+            <li><button class="dropdown-item" id="dark-theme">Dark Theme</button></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

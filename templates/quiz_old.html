@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Spam Awareness Quiz</title>
+    <!-- Link to Static CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <!-- Include your theme-switching JavaScript here -->
+    <script src="{{ url_for('static', filename='scripts.js') }}"></script>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="quiz.html" class="active">Spam Awareness Quiz</a>
+        </nav>
+    </header>
+
+    <div class="quiz-container">
+        <div class="quiz-card">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+            <h2 id="question-text">Loading question...</h2>
+            <div class="options-container" id="options"></div>
+            <button id="next-btn" class="hidden">Next</button>
+        </div>
+    </div>
+
+    <!-- Result Section -->
+    <div id="result-container" class="hidden">
+        <h2>🎉 Quiz Completed! 🎉</h2>
+        <p id="score-display"></p>
+        <button class="btn" onclick="restartQuiz()">Play Again</button>
+    </div>
+
+</body>
+</html>
